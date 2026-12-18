@@ -175,5 +175,5 @@ function product(){
   {t:'Colour photos instead of dots',n:'The live page shows 9 two-tone colour dots.',c:'Round photo thumbnails. Tapping one swaps the main photo.',w:'Shoppers see the actual garment in each colour.',s:'#cl'},
   {t:'Swipe gallery on phones',n:'Thumbnails sit in a small strip under the main photo on phones.',c:'Swipe through large photos with dots, thumbnails on desktop.',w:'Photos of real wearers are the best proof of fit.',s:'.gal'}];
 }
-var pg=document.body.dataset.page;document.addEventListener('DOMContentLoaded',function(){if(pg==='home')home();else if(pg==='collection')collection();else product();var s=document.createElement('script');s.src='imp.js?v=3';document.body.appendChild(s)});
+var pg=document.body.dataset.page;document.addEventListener('DOMContentLoaded',function(){if(pg==='home')home();else if(pg==='collection')collection();else product();var s=document.createElement('script');s.src='imp.js?v=4';document.body.appendChild(s)});
 })();
