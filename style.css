@@ -106,7 +106,7 @@ footer p{color:var(--mute);margin:0 0 12px}.fb{margin-top:44px;padding-top:22px;
 /* collection */
 .crumb{padding:18px 0;font-size:13.5px;color:var(--mute)}.crumb a{text-decoration:none}.crumb a:hover{text-decoration:underline}.crumb span{margin:0 8px}
 .ph1{padding:56px 0 24px;text-align:center}.ph1 h1{font-size:clamp(44px,6vw,80px)}.ph1 p{max-width:56ch;margin:14px auto 0;color:var(--mute)}
-.fbar{position:sticky;top:68px;z-index:40;background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.fbar{position:sticky;top:var(--hh,68px);z-index:40;background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .fbar .wrap{display:flex;align-items:center;gap:18px;min-height:64px;justify-content:space-between}
 .chips{display:flex;flex-wrap:wrap;gap:8px 8px;align-items:center}.chips .g{display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding-right:14px;margin-right:6px;border-right:1px solid var(--line)}.chips .g:last-child{border:0}
 .chips .gl{font:500 11px/1 Jost;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);margin-right:4px}
@@ -148,7 +148,7 @@ footer p{color:var(--mute);margin:0 0 12px}.fb{margin-top:44px;padding-top:22px;
  .two,.ed,.story{grid-template-columns:1fr}.ed img{min-height:0;aspect-ratio:3/2}
  .grid{grid-template-columns:repeat(2,1fr);gap:30px 12px}.card h3{font-size:13px}.card .qa{font-size:11px;letter-spacing:.1em}
  .car .row{grid-auto-columns:calc((100% - 12px)/2);gap:12px}
- .fbar{top:60px}.fbar .wrap{min-height:58px}.fbtn{display:inline-flex}.chips{display:none}.fbar.open .chips{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:90;background:#fff;border-top:1px solid var(--ink);padding:22px 18px 90px;max-height:80vh;overflow:auto;flex-direction:column;align-items:flex-start;gap:16px}
+ .fbar .wrap{min-height:58px}.fbtn{display:inline-flex}.chips{display:none}.fbar.open .chips{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:90;background:#fff;border-top:1px solid var(--ink);padding:22px 18px 90px;max-height:80vh;overflow:auto;flex-direction:column;align-items:flex-start;gap:16px}
  .chips .g{border:0;padding:0;margin:0;flex-wrap:wrap}.chips .gl{width:100%;margin:0 0 4px}.fclose{display:none}.fbar.open .fclose{display:flex;position:fixed;left:18px;right:18px;bottom:18px;z-index:95}
  .pd{grid-template-columns:1fr;gap:20px;padding-bottom:50px}.gal{position:static;grid-template-columns:1fr}.gth{display:none}.gd{display:flex}
  .rvh{grid-template-columns:1fr}.rvs{grid-template-columns:1fr}.stk{display:flex}.fg{grid-template-columns:1fr}

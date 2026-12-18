@@ -28,7 +28,7 @@ function chrome(active){
  +'<div><h4>Get in touch</h4><p>We know how complicated online underwear shopping can be, so if you do need any help, please don\u2019t hesitate to contact us.</p><a class="lnk" href="'+L.pages.contact+'" target="_blank" rel="noopener">Contact us</a></div></div>'
  +'<div class="fb"><span>\u00a9 2026 LoveRose. Design concept by Tsomo Spring Solutions.</span><span>Ratings, reviews and the sign-up form are sample placeholders.</span></div></div></footer><div class="toast" role="status" aria-live="polite"></div>';
  document.body.insertAdjacentHTML('beforeend',f);
- var top=$('.top');addEventListener('scroll',function(){top.classList.toggle('sh',scrollY>30)},{passive:true});
+ var top=$('.top');function hh(){document.documentElement.style.setProperty('--hh',top.offsetHeight+'px')}hh();var hht;addEventListener('scroll',function(){top.classList.toggle('sh',scrollY>30);hh();clearTimeout(hht);hht=setTimeout(hh,260)},{passive:true});addEventListener('resize',hh);
  var dr=$('#dr');$('#mbtn').onclick=function(){dr.classList.add('on')};dr.onclick=function(e){if(e.target===dr||e.target.className==='x')dr.classList.remove('on')};
  $('#bagb').onclick=function(e){e.preventDefault();toast(bag?bag+' item'+(bag>1?'s':'')+' in your bag (concept)':'Your bag is empty (concept)')};
  var i=0,at=$('#annt');setInterval(function(){i=(i+1)%msgs.length;at.textContent=msgs[i]},5000);
@@ -175,5 +175,5 @@ function product(){
   {t:'Colour photos instead of dots',n:'The live page shows 9 two-tone colour dots.',c:'Round photo thumbnails. Tapping one swaps the main photo.',w:'Shoppers see the actual garment in each colour.',s:'#cl'},
   {t:'Swipe gallery on phones',n:'Thumbnails sit in a small strip under the main photo on phones.',c:'Swipe through large photos with dots, thumbnails on desktop.',w:'Photos of real wearers are the best proof of fit.',s:'.gal'}];
 }
-var pg=document.body.dataset.page;document.addEventListener('DOMContentLoaded',function(){if(pg==='home')home();else if(pg==='collection')collection();else product();var s=document.createElement('script');s.src='imp.js';document.body.appendChild(s)});
+var pg=document.body.dataset.page;document.addEventListener('DOMContentLoaded',function(){if(pg==='home')home();else if(pg==='collection')collection();else product();var s=document.createElement('script');s.src='imp.js?v=3';document.body.appendChild(s)});
 })();
